@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://munishwarar.vercel.app/sitemap.xml
