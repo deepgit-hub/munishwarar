@@ -3,11 +3,11 @@ const TEMPLE_DATA = {
   temple: {
     nameTa: "ஸ்ரீ முனீஸ்வரர் திருக்கோயில்",
     nameEn: "Sri Muniswarar Temple",
-    address: "Palar River, Vaniyambadi, Tirupattur District, Tamil Nadu, India",
-    hours: "காலை 6:00 – இரவு 11:00",
-    hoursEn: "Morning 6:00 AM – Night 11:00 PM",
-    mapQuery: "Palar River, Vaniyambadi, Tirupattur District, Tamil Nadu, India",
-    directionsUrl: "https://www.google.com/maps/place/12%C2%B041'14.1%22N+78%C2%B036'59.6%22E/@12.687244,78.6139912,17z/data=!3m1!4b1!4m4!3m3!8m2!3d12.687244!4d78.6165661?hl=en&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
+    address: "Konamedu, Vaniyambadi, Tamil Nadu 635751",
+    hours: "24x7",
+    hoursEn: "24x7",
+    mapQuery: "MJP8+VMR, Konamedu, Vaniyambadi, Tamil Nadu 635751",
+    directionsUrl: "https://www.google.com/maps/place/SRI+MUNEESWARAR+TEMPLE/@12.6872255,78.6166541,17z/data=!3m1!4b1!4m6!3m5!1s0x3bada9a8b7b1688f:0x46537a9b5170c754!8m2!3d12.6872255!4d78.6166541!16s%2Fg%2F11cs11rpjw?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
     social: {
       facebook: "https://www.facebook.com/share/187XKBtYWz/",
       instagram: "https://www.instagram.com/muniswaran_100?knvt=MTgzdzk2bDl2bmUyaA==",
@@ -66,9 +66,9 @@ const TEMPLE_DATA = {
   ],
 
   poojas: [
-    { ta: "மயிலார் திருவிழா - ஸ்ரீ ரேணுகா பரமேஸ்வரி ஊர்வலம் (பூக்கரகம், தீமிதி, உஞ்சல் சேவை) மற்றும் ஸ்ரீ வீரபாத்திரர், ஸ்ரீ வீரபாத்திரகாளியம்மன் திருக்கல்யாணம்", en: "Mayilaar Thiruvizha - Sri Renugaparameswari Oorvalam (Pookkaragam, Thee midi, Unjal sevai) & Sri Veera Baathirar, Sri Veera Baathira Kaliamman Thirukalyanam", img: "",
-      body: "பொங்கலுக்கு அடுத்த 8-ஆம் நாளில் ஸ்ரீ ரேணுகா பரமேஸ்வரி அம்மன் பூக்கரகம், தீமிதி மற்றும் உஞ்சல் சேவையுடன் மயிலார் திருவிழா ஊர்வலமாக எழுந்தருளும் சிறப்பு விழா. அதேவிழாவின் போது ஸ்ரீ வீரபாத்திரர் மற்றும் ஸ்ரீ வீரபாத்திரகாளியம்மன் திருக்கல்யாணம் தெய்விகச் சிறப்புடன் நடைபெறும்.",
-      highlight: "பூக்கரகம் • தீமிதி • உஞ்சல் சேவை • வீரபாத்திரர்-வீரபாத்திரகாளியம்மன் திருக்கல்யாணம்",
+    { ta: "மயிலார் திருவிழா - ஸ்ரீ ரேணுகா பரமேஸ்வரி ஊர்வலம் (பூக்கரகம், தீமிதி, ஊஞ்சல் சேவை) மற்றும் ஸ்ரீ வீரபாத்திரர், ஸ்ரீ வீரபாத்திரகாளியம்மன் திருக்கல்யாணம்", en: "Mayilaar Thiruvizha - Sri Renugaparameswari Oorvalam (Pookkaragam, Thee midi, Unjal sevai) & Sri Veera Baathirar, Sri Veera Baathira Kaliamman Thirukalyanam", img: "",
+      body: "பொங்கலுக்கு அடுத்த 8-ஆம் நாளில் ஸ்ரீ ரேணுகா பரமேஸ்வரி அம்மன் பூக்கரகம், தீமிதி மற்றும் ஊஞ்சல் சேவையுடன் மயிலார் திருவிழா ஊர்வலமாக எழுந்தருளும் சிறப்பு விழா. அதேவிழாவின் போது ஸ்ரீ வீரபாத்திரர் மற்றும் ஸ்ரீ வீரபாத்திரகாளியம்மன் திருக்கல்யாணம் தெய்விகச் சிறப்புடன் நடைபெறும்.",
+      highlight: "பூக்கரகம் • தீமிதி • ஊஞ்சல் சேவை • வீரபாத்திரர்-வீரபாத்திரகாளியம்மன் திருக்கல்யாணம்",
       spirit: "அம்மன் மற்றும் தெய்வீக தம்பதியரின் அருளால் குடும்பத்தில் நலம், ஒற்றுமை, மன அமைதி மற்றும் பாதுகாப்பு பெருகும் என்பது பக்தர்களின் நம்பிக்கை.",
       day: "பொங்கலுக்கு அடுத்த 8-ஆம் நாள்", timing: "" },
     { ta: "பௌர்ணமி சிறப்பு பூஜை", en: "Pournami Special Pooja", img: "",
@@ -361,11 +361,11 @@ function renderPoojas() {
 /* ---------------------- Contact: maps ---------------------- */
 function renderMaps() {
   $$("[data-map]").forEach(box => {
-    const q = encodeURIComponent("12.687244,78.6165661");
+    const q = encodeURIComponent("12.6872255,78.6166541");
     const iframe = document.createElement("iframe");
     iframe.loading = "lazy";
     iframe.referrerPolicy = "no-referrer-when-downgrade";
-    iframe.title = "Google Maps — Palar River, Vaniyambadi, Tirupattur District";
+    iframe.title = "Google Maps — MJP8+VMR, Konamedu, Vaniyambadi, Tamil Nadu 635751";
     iframe.src = `https://www.google.com/maps?q=${q}&output=embed`;
     box.appendChild(iframe);
   });

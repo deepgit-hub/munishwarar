@@ -414,6 +414,7 @@ body:has(> .site-header){overflow-x:clip}
 .invitation-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.2rem}
 .invitation-card{position:relative;padding:.5rem;border:1px solid rgba(101,28,43,.16);border-radius:18px;background:rgba(255,255,255,.72);box-shadow:0 16px 36px -26px rgba(33,27,24,.55);cursor:pointer;overflow:hidden}
 .invitation-card img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;transition:transform .45s ease}
+.invitation-card--landscape img{aspect-ratio:4/3;object-fit:contain;background:rgba(255,255,255,.92)}
 .invitation-card span{display:block;padding:.75rem .25rem .35rem;color:var(--maroon);font-family:var(--serif-ta);font-weight:600}
 .invitation-card:hover img{transform:scale(1.035)}
 .invitation-modal{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:2rem;background:rgba(20,15,12,.92)}
