@@ -3,7 +3,7 @@ const TEMPLE_DATA = {
   temple: {
     nameTa: "ஸ்ரீ முனீஸ்வரர் திருக்கோயில்",
     nameEn: "Sri Muniswarar Temple",
-    address: "Konamedu, Vaniyambadi, Tamil Nadu 635751",
+    address: "Indhupettai, Palarru Karaiyoram, Vaniyambadi, Tirupattur District",
     hours: "24x7",
     hoursEn: "24x7",
     mapQuery: "MJP8+VMR, Konamedu, Vaniyambadi, Tamil Nadu 635751",
@@ -365,7 +365,7 @@ function renderMaps() {
     const iframe = document.createElement("iframe");
     iframe.loading = "lazy";
     iframe.referrerPolicy = "no-referrer-when-downgrade";
-    iframe.title = "Google Maps — MJP8+VMR, Konamedu, Vaniyambadi, Tamil Nadu 635751";
+    iframe.title = "Google Maps — Indhupettai, Palarru Karaiyoram, Vaniyambadi, Tirupattur District";
     iframe.src = `https://www.google.com/maps?q=${q}&output=embed`;
     box.appendChild(iframe);
   });
