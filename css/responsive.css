@@ -25,7 +25,7 @@
 @media (max-width:860px){
   .temple-banner{padding-block:.95rem}
   .home-hero .deity-col{min-height:100vh;min-height:100svh;padding:1rem .35rem}
-  .home-hero .hero-deity{width:min(100%,740px)}
+  .home-hero .hero-deity{width:min(108%,790px)}
   .temple-banner .banner-horse{display:none}
   .temple-banner p{font-weight:700}
   .temple-banner .brand-mark{
@@ -236,7 +236,7 @@
   .home-hero .hero-petals span:nth-child(4){--petal-top:68%;--petal-left:9%;--petal-time:13s;--petal-delay:-4s}
   .home-hero .hero-petals span:nth-child(5){--petal-top:80%;--petal-left:23%;--petal-delay:-6s}
   .home-hero .hero-petals span:nth-child(6){--petal-top:78%;--petal-left:77%;--petal-time:11s;--petal-delay:-3s}
-  .home-hero .hero-deity{z-index:2;animation:none}
+  .home-hero .hero-deity{z-index:2;width:119%;animation:none}
 
   @keyframes hero-mandala-turn{to{transform:rotate(1turn)}}
   @keyframes hero-aura-breathe{
